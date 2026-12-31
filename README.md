@@ -6,6 +6,6 @@ i build things nobody asked for. then people ask for them.<br>minecraft clients,
 
 <p><a href="https://sever.fvtvrc.com"><img src="sever.svg" width="100%" alt="sever, a minecraft 1.8.9 client for windows, written in rust. i made most of it, together with one other developer."></a><a href="https://fvtvrc.com/coven"><img src="coven.svg" width="50%" alt="coven, a hundred minecraft bots in one small program."></a><a href="https://fvtvrc.com/zero"><img src="zero.svg" width="50%" alt="zero, my own ai. i text it a job, it does it."></a><a href="https://fvtvrc.com/titan"><img src="titan.svg" width="50%" alt="titan, a bot that taught itself sword fighting."></a><a href="https://fvtvrc.com/brick"><img src="brick.svg" width="50%" alt="3d to lego. 3d model in, lego building plan out."></a><a href="https://fvtvrc.com/rewind"><img src="rewind.svg" width="50%" alt="rewind, instant replay for windows, in 1.3 mb."></a><a href="https://fvtvrc.com/hush"><img src="hush.svg" width="50%" alt="hush stops ads from making your second monitor blink."></a></p>
 
-there is more on [my page](https://fvtvrc.com). the code of [rewind](https://github.com/NotFuture1/rewind), [hush](https://github.com/NotFuture1/hush) and [ac](https://github.com/NotFuture1/ac) is right here.
+there is more on [my page](https://fvtvrc.com). the code of [rewind](https://github.com/fvtr/rewind), [hush](https://github.com/fvtr/hush) and [ac](https://github.com/fvtr/ac) is right here.
 
 <sub>the moon is drawn from nasa data. not an official minecraft product.</sub>
